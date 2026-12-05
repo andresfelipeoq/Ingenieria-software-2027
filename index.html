@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ingeniería de Software 2027</title>
+<meta name="description" content="Guía interactiva de Ingeniería de Software 2027: frontend, backend, bases de datos, lenguajes del pasado y del presente, y más.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">Universidad de Caldas · Guía 2027</p>
+  <h1>Ingeniería de Software 2027</h1>
+  <p class="lead">Un mapa vivo de la profesión: capas de un sistema, lenguajes que marcaron la historia y las herramientas que se usan hoy. Elige un tema y se despliega.</p>
+  <div class="hero-tools">
+    <input id="buscar" type="search" placeholder="Buscar tecnología (ej. Rust, PostgreSQL)" aria-label="Buscar tecnología">
+    <button id="abrirTodo" class="ghost" type="button">Abrir todo</button>
+    <button id="cerrarTodo" class="ghost" type="button">Cerrar todo</button>
+  </div>
+</header>
+<main class="layout">
+  <nav id="menu" class="menu" aria-label="Temas"></nav>
+  <section id="contenido" class="contenido" aria-live="polite"></section>
+</main>
+<footer class="foot">Ingeniería de Software 2027 · Material de apoyo académico</footer>
+<script src="script.js"></script>
+</body>
+</html>
