@@ -2,6 +2,8 @@
 
 # Ingeniería de Software 2027
 
+https://andresfelipeoq.github.io/Ingenieria-software-2027
+
 **Una guía interactiva para entender cómo se construye el software hoy y cómo se llegó hasta aquí.**
 
 Frontend · Backend · Bases de datos · Lenguajes · DevOps · Inteligencia artificial
