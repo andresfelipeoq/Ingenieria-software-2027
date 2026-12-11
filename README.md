@@ -12,11 +12,6 @@ Frontend · Backend · Bases de datos · Lenguajes · DevOps · Inteligencia art
 
 ---
 
-## Descripción
-
-Sitio web estático y dinámico que reúne en un solo lugar los temas centrales de la ingeniería de software. Cada tema es un botón: al hacer clic, el contenido se despliega con una animación suave. Incluye un recorrido por los lenguajes de programación del **pasado** y del **presente**, con filtro por época.
-
-> No requiere instalación, servidores ni dependencias. Solo HTML, CSS y JavaScript puro.
 
 ## Contenido
 
@@ -53,37 +48,3 @@ ingenieria-software-2027/
 └── README.md      Este documento
 ```
 
-## Cómo usarlo
-
-1. Descarga los cuatro archivos en una misma carpeta.
-2. Abre `index.html` con doble clic en cualquier navegador moderno.
-3. Para publicarlo, sube la carpeta a GitHub Pages, Netlify o Vercel.
-
-## Cómo editar el contenido
-
-Todo el texto vive en el arreglo `DATA` de `script.js`. Para agregar un tema nuevo, añade un objeto con esta forma y aparecerá su botón automáticamente:
-
-```js
-{
-  id: "seguridad",
-  t: "Ciberseguridad",
-  i: "Introducción del tema.",
-  s: [["Subtítulo", [L("Nombre", "Descripción")]]]
-}
-```
-
-## Tecnologías
-
-HTML5 semántico, CSS3 con variables, Grid y transiciones, y JavaScript moderno sin librerías. Las tipografías (Bricolage Grotesque, IBM Plex) se cargan desde Google Fonts y tienen alternativas locales si no hay conexión.
-
-## Autoría
-
-Material de apoyo académico preparado para la **Universidad de Caldas**, Colombia.
-
----
-
-<div align="center">
-
-*Aprender el pasado de la programación es la mejor manera de elegir bien las herramientas del futuro.*
-
-</div>
